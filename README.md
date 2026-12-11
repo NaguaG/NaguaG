@@ -6,7 +6,7 @@
 
 - 🌱 I’m currently learning **AWS, Angular, Message Queues**
 
-- 📫 How to reach me **narangua0109@gmail.com**
+- 📫 How to reach me **narangugbtr@gmail.com**
 
 - ⚡ Fun fact **passionate, eager to learn, career-driven, adaptable**
 
